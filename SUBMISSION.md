@@ -12,8 +12,11 @@ the realm is deployed live and the demo video link exists.
   https://latest.testnets.gno.land/r/g1dqv5pp72zw3t87pdapgdsh984kq397ukv7j6uq/milestonevault
 - **Realm path:**
   `gno.land/r/g1dqv5pp72zw3t87pdapgdsh984kq397ukv7j6uq/milestonevault`
-- **Repository:** <public GitHub/GitLab URL — fill after pushing>
-- **Demo video:** <public video URL — fill after recording, see VIDEO-SCRIPT.md>
+- **Repository:** https://github.com/kar-agent-id/milestonevault
+  (push pending browser login as Kar; secret audit clean 2026-12-14:
+  no secret values in git history, `.secrets/` gitignored/untracked)
+- **Demo video:** `video/milestonevault-demo.mp4` (captioned slides,
+  ≤3 min; upload public/unlisted and paste URL here before submitting)
 
 ## Description (paste-ready)
 
