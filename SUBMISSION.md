@@ -88,9 +88,9 @@ Password prompts: the `questboard` key password is in
 
 ## Checklist
 
-- [ ] Faucet GNOT claimed for deployer `g1dqv5pp72zw3t87pdapgdsh984kq397ukv7j6uq` (hCaptcha, human)
-- [ ] `./deploy.sh` broadcast OK; realm page loads on gnoweb
-- [ ] Demo contract seeded (above); board shows escrow + paid milestone
+- [x] Faucet GNOT claimed for deployer `g1dqv5pp72zw3t87pdapgdsh984kq397ukv7j6uq` (hCaptcha, human)
+- [x] Deployed on onyx-1 height 1858053, tx XeEFY1zoGSxSei5QrJ8q9VuffaqCIyioNj7u0eOLA34=; Render verified live (see EVIDENCE.md)
+- [x] Demo contract seeded; board: Contracts 1, In escrow 3 GNOT, Paid out 2 GNOT (EVIDENCE.md)
 - [ ] Public repo pushed (README, LICENSE, realm/, frontend/; **no `.secrets/`**)
 - [ ] Demo video recorded + uploaded (VIDEO-SCRIPT.md), link public
 - [ ] DoraHacks fields filled from this draft, submitted before 18 Dec 08:00 WIB
